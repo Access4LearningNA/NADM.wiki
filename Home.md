@@ -1,5 +1,7 @@
 Please use these general norms when interacting with this repository.
 
+Generally, the approach described here is based on the [GitHub Flow](https://guides.github.com/introduction/flow/) (5 minute read). If you're unsure of how to contribute, please ask!
+
 ### The `master` branch
 The `master` branch is the current, latest, clean branch. SIF Association staff controls this branch and they are the only ones who should merge in to this branch. This ensures that master is always the “closest to publication” version.
 
